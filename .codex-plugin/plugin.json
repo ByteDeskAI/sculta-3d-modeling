@@ -1,19 +1,19 @@
 {
   "name": "sculta-3d-modeling",
   "version": "0.1.0",
-  "description": "Build editable 3D models with Sculta, check geometry, preview assemblies and export meshes or Blender scenes.",
+  "description": "ByteDeskAI · Sculta 3D Modeling — Turn dimensions or a sketch into an editable 3D assembly.",
   "author": {
     "name": "Helms AI"
   },
-  "repository": "https://github.com/Helms-AI/sculta-3d-modeling",
-  "homepage": "https://github.com/Helms-AI/sculta-3d-modeling",
+  "repository": "https://github.com/ByteDeskAI/sculta-3d-modeling",
+  "homepage": "https://bytedesk.ai/open-source/sculta-3d-modeling",
   "license": "MIT",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Sculta 3D Modeling",
-    "shortDescription": "Model, inspect and export 3D assemblies with Sculta",
-    "developerName": "Helms AI",
+    "displayName": "ByteDeskAI · Sculta 3D Modeling",
+    "shortDescription": "Turn dimensions or a sketch into an editable 3D assembly.",
+    "developerName": "ByteDeskAI",
     "defaultPrompt": [
       "Build a small tabletop radio with a movable tuning dial. Show the preview and give me a GLB and its editable Sculta source."
     ],
